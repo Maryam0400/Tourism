@@ -1,0 +1,244 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f2ec;
+    color: #333;
+    text-align: left;
+}
+header {
+    background-color: #f0e6d6;
+    padding: 20px;
+    text-align: left;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+nav {
+    background-color: #d4c4aa;
+    padding: 10px 0;
+    display: flex;
+    text-align: center;
+
+}
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-size: 1.2em;
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+}
+nav a:hover {
+    color: #8a704e;
+    background-color: #f0e6d6;
+}
+section {
+    padding: 20px;
+}
+.gallery-category {
+    margin-bottom: 40px;
+}
+.gallery-category h2 {
+    font-size: 1.8em;
+    color: #8a704e;
+    margin-bottom: 15px;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+.gallery img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #d4c4aa;
+}
+.restaurant-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.restaurant {
+    padding: 15px;
+    background-color: #fffaf3;
+    border: 1px solid #d4c4aa;
+    border-radius: 8px;
+}
+.restaurant h3 {
+    margin: 0;
+    font-size: 1.5em;
+    color: #8a704e;
+}
+.restaurant p {
+    margin: 5px 0;
+}
+
+.restaurant img {
+    width: 200px;
+    height: 200px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+
+.Home { text-align: center;
+    margin: 20px auto; 
+    padding: 20px; 
+    background-color: #d4c4aa; 
+    border: 1px solid #ccc; 
+    border-radius: 10px; width: 50%;}
+.Home img {
+       max-width: 50%;
+       height: auto;
+       margin-bottom: 10px;
+   }
+   
+.Destinations { display: flex; 
+   flex-wrap: wrap;
+    gap: 20px; } 
+
+.Destinations1 { background-color: #d4c4aa; 
+   padding: 20px; border: 1px solid #ccc; 
+   border-radius: 10px; font-size: 18px; color: #333; 
+   margin: 10px; flex: 1 1 300px; } 
+
+.Destinations1 img { max-width: 76%; height: auto; } 
+.Destinations1 h2 { margin: 0 0 10px 0; font-size: 24px; } 
+.Destinations1 p { margin: 10px 0; } 
+.Destinations1 a { display: inline-block; margin-top: 10px; padding: 10px 20px;
+    background-color: #8a704e; color: rgb(255, 255, 255); 
+    text-decoration: none; border-radius: 5px; }
+    h2{
+        margin: 0;
+    font-size: 2em;
+    color: #8a704e;
+     }
+     h3{
+        margin: 0;
+    font-size: 1.5em;
+    color: #8a704e;
+     }
+     h4{
+        margin: 0;
+    font-size: 1em;
+    color: #8a704e;
+     }
+    .destination img {max-width: 20%; height: 20%;}
+    
+    
+    .destination {
+        margin: 20px;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        background-color: #fff;
+    }
+    .destination {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+    }
+    .season {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+    }
+    .season img {
+        max-width: 20%;
+        height: 20%;
+    }
+    
+    footer {
+        text-align: center;
+        margin-top: 2em;
+        padding: 1em 0;
+        background-color: #d4c4aa;
+        color: #000;
+    }
+    
+    section {
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .experience {
+        background-color: #fff;
+        padding: 15px;
+        border: 1px solid #d4c4aa;
+        border-radius: 8px;
+        text-align: center;
+    }
+    
+    .experience img {
+        width: 300px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin: 10px 0;
+    }
+    
+    .experience h2 {
+        font-size: 1.8em;
+        color: #8a704e;
+        margin-bottom: 10px;
+    }
+    
+    .experience p {
+        margin: 5px 0;
+        font-size: 1em;
+    }
+    
+    .experience p:last-of-type {
+        font-size: 1.2em;
+        color: #8a704e;
+    }
+
+    .weather-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+    
+    .location {
+        font-size: 1.8em;
+        color: #8a704e;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    
+    .weather-card {
+        background-color: #fff;
+        border: 1px solid #d4c4aa;
+        border-radius: 10px;
+        padding: 15px;
+        margin: 10px;
+        width: 300px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    .weather-card h2 {
+        font-size: 1.5em;
+        color: #8a704e;
+        margin-bottom: 10px;
+    }
+    
+    .weather-card .temperature {
+        font-size: 2em;
+        color: #333;
+        margin-bottom: 5px;
+    }
+    
+    .weather-card div {
+        font-size: 1.2em;
+        color: #555;
+    }
